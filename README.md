@@ -165,4 +165,5 @@ Jika menggunakan `UserSeeder` (`php artisan db:seed`), akun berikut tersedia unt
 
 ## Pengembang
 
-Dikembangkan dalam rangka pelaksanaan **Kerja Praktik (KP)** di **Dinas Pekerjaan Umum dan Penataan Ruang (PUPR)** tahun **2026** oleh [Dhea Muhamad Faisal](https://github.com/dheamuhamadfaisal).
+Dikembangkan dalam rangka pelaksanaan **Kerja Praktik (KP)** di **Dinas Pekerjaan Umum dan Penataan Ruang (PUPR)** tahun **2026** oleh [Dhea Muhamad Faisal Angriawan & Moh Ramdani](https://github.com/dheamuhamadfaisal).
+
